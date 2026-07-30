@@ -5,7 +5,7 @@
 <p style="width:200;" align="center"> <img style="width:100%;" src="./assets/profile_github.gif" alt="Mazen marwan" /> </p>
 
 
-📫 How to reach me: **mazen55moez@gmail.com**
+📫 How to reach me: **mazen56moez@gmail.com**
 
 
 ## Connect with me:
