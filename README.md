@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Mazen!</h1>
 
-<h1 align="center"> I am a Senior Systems and Biomedical Engineer || Cairo University </h1>
+<h1 align="center"> I am a Systems and Biomedical Engineer </h1>
 
 <p style="width:200;" align="center"> <img style="width:100%;" src="./assets/profile_github.gif" alt="Mazen marwan" /> </p>
 
