@@ -1,38 +1,50 @@
-<h1 align="center">Hey, I'm Mazen!</h1>
+<p align="center">
+  <a href="https://mazen-marwan.vercel.app"><img src="assets/banner.svg" width="100%" alt="Mazen Marwan, Biomedical AI Engineer. AI for medical imaging, signals and software."></a>
+</p>
 
-<h1 align="center"> I am a Biomedical AI Engineer </h1>
+<p align="center">
+  <a href="https://mazen-marwan.vercel.app"><img src="assets/btn-portfolio.svg" height="60" alt="Visit my portfolio"></a>
+</p>
 
-<p style="width:200;" align="center"> <img style="width:100%;" src="./assets/profile_github.gif" alt="Mazen marwan" /> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mazen-marwan-5347b4253"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="mailto:mazen56moez@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
+  <a href="https://mazen-marwan.vercel.app/Mazen_Marwan_CV.pdf"><img src="assets/btn-cv.svg" height="42" alt="View my CV"></a>
+</p>
 
+## Hey, I'm Mazen 👋
 
-📫 How to reach me: **mazen56moez@gmail.com**
+I build deep learning models that read medical scans, and the software people use to work with them.
 
+- 🎓 Studying for an Erasmus Mundus Joint Master in **Imaging and Light in Extended Reality (IMLEX)**
+- 🧠 Researching how AI can help doctors read medical images
+- 🏛️ B.Sc. in **Systems and Biomedical Engineering**, Cairo University
 
-## Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mazen-marwan-5347b4253)
+## Research
 
-## Programming Languages:
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
+**Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI**<br>
+IEEE EMBC 2026, Toronto. 🏆 Best Student Paper Award nominee.
 
+<a href="https://arxiv.org/abs/2612.15165"><img src="assets/btn-paper.svg" height="42" alt="Read the paper"></a>
+<a href="https://github.com/Mazenmarwan023/nnU-FCD"><img src="assets/btn-code.svg" height="42" alt="See the code"></a>
 
+## Tools I use
 
-<h3 align="left">Web Development:</h3>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-</a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-</a>
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-plain.svg" alt="nextjs" width="40" height="40"/> 
-</a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-</a>
-
+<p>
+  <img src="assets/tools/python.svg" width="78" alt="Python">
+  <img src="assets/tools/cplusplus.svg" width="78" alt="C++">
+  <img src="assets/tools/javascript.svg" width="78" alt="JavaScript">
+  <img src="assets/tools/java.svg" width="78" alt="Java">
+  <img src="assets/tools/pytorch.svg" width="78" alt="PyTorch">
+  <img src="assets/tools/tensorflow.svg" width="78" alt="TensorFlow">
+  <img src="assets/tools/opencv.svg" width="78" alt="OpenCV">
+  <img src="assets/tools/numpy.svg" width="78" alt="NumPy">
+  <img src="assets/tools/scikitlearn.svg" width="78" alt="Scikit-learn">
+  <img src="assets/tools/pandas.svg" width="78" alt="Pandas">
+  <img src="assets/tools/react.svg" width="78" alt="React">
+  <img src="assets/tools/nextjs.svg" width="78" alt="Next.js">
+  <img src="assets/tools/nodejs.svg" width="78" alt="Node.js">
+  <img src="assets/tools/html5.svg" width="78" alt="HTML">
+  <img src="assets/tools/css3.svg" width="78" alt="CSS">
+  <img src="assets/tools/arduino.svg" width="78" alt="Arduino">
+</p>
